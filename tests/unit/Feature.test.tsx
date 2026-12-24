@@ -65,7 +65,7 @@ describe("Feature (component)", () => {
       manifests.set("remote-frame", {
         name: "remote.jpg",
         mimeType: "image/jpeg",
-        size: 3,
+        size: 2, // "aGk=" decodes to two bytes
         chunks: 1,
         deviceId: "device-remote",
         by: "session-remote",
